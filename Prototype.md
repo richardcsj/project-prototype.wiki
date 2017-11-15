@@ -9,7 +9,14 @@ To make it verified, An admin have to connect and activate the user's account.
 link to login : /login  
 Admin account : alice/alice  
 then we can activate the account by following the steps :  
-Login **->** Go To Menu **->** Users Management **->** click the button below to activate user  
+Login as Admin **->** Go To Menu **->** Users Management **->** click the button below to activate user  
 ![activate account](https://i.imgur.com/FTWLbdZ.png)   
 If we go back and login with that user now we gonna find it verified and we mention the admin who validated his account :  
 ![account validated](https://i.imgur.com/ShqwLSc.png)  
+Another relation between users is the one relating a customer with owner through the property.  
+Owner account : bob/bob
+We can see all the clients of a specific owner by following these steps :   
+Login as Owner **->** Go To Menu **->** My Clients **->** And we can choose to contact our client
+![my client](https://i.imgur.com/dXstuco.png)  
+**2. User to domain relations :**   
+
